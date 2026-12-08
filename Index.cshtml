@@ -1,0 +1,95 @@
+﻿@page
+@model IndexModel
+@{
+
+    ViewData["Title"] = "Home";
+}
+
+<section class="intro-row">
+
+    <div class="intro-box">
+
+        <h2>Welcome to Citi Gym</h2>
+
+        <p>
+            Citi Gym is a modern fitness facility dedicated to helping
+            members achieve their health and fitness goals through
+            expert coaching and high-quality equipment.
+        </p>
+
+    </div>
+
+    <div class="about-link-box">
+
+        <p>
+            Learn more about our mission, values and facilities.
+        </p>
+
+        <a asp-page="/About">
+            Read More
+        </a>
+
+    </div>
+
+</section>
+
+<section class="carousel-section">
+
+    <div class="carousel">
+
+        <button id="prevBtn" class="carousel-btn">
+            ◀
+        </button>
+
+        <img id="carouselImage"
+             src="~/images/bicepcurls.jpg"
+             alt="Gym Image">
+
+        <button id="nextBtn" class="carousel-btn">
+            ▶
+        </button>
+
+    </div>
+
+</section>
+
+
+<section>
+
+    <div class="section-banner">
+        Popular Activities
+    </div>
+
+</section>
+
+<section class="activities-row">
+
+    <div class="activity-home">
+        <h3>Pilates</h3>
+    </div>
+
+    <div class="activity-home">
+        <h3>Spin</h3>
+    </div>
+
+    <div class="activity-home">
+        <h3>HIIT</h3>
+    </div>
+
+</section>
+
+<section class="signup-box">
+
+    <p>
+        Interested? Sign up now and explore all available classes.
+    </p>
+
+    <a asp-page="/Activities">
+        View Activities
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Citi Gym</p>
+</footer>

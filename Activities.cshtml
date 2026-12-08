@@ -1,0 +1,70 @@
+﻿@page
+@model CitiGym.Pages.ActivitiesModel
+@{
+    ViewData["Title"] = "Activities";
+}
+
+<section>
+
+    <div class="page-banner">
+        <h2>Activities</h2>
+    </div>
+
+    <div class="filter-panel">
+
+        <h3>Filter Activities</h3>
+
+        <div class="filter-buttons">
+
+            <button onclick="filterSelection('all')">All</button>
+            <button onclick="filterSelection('hiit')">HIIT</button>
+            <button onclick="filterSelection('spin')">Spin</button>
+            <button onclick="filterSelection('yoga')">Yoga</button>
+            <button onclick="filterSelection('strength')">Strength</button>
+            <button onclick="filterSelection('beginner')">Beginner</button>
+            <button onclick="filterSelection('intermediate')">Intermediate</button>
+            <button onclick="filterSelection('advanced')">Advanced</button>
+
+        </div>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card hiit advanced">
+            <h3>HIIT</h3>
+            <p>Duration: 45 mins</p>
+            <p>Difficulty: Advanced</p>
+            <p>Price: £10</p>
+            <p>Schedule: Monday 5pm - 5.45pm</p>
+        </div>
+
+        <div class="activity-card spin intermediate">
+            <h3>Spin Class</h3>
+            <p>Duration: 45 mins</p>
+            <p>Difficulty: Intermediate</p>
+            <p>Price: £8</p>
+            <p>Schedule: Tuesday 6pm - 6.45pm</p>
+        </div>
+
+        <div class="activity-card yoga beginner">
+            <h3>Yoga & Pilates</h3>
+            <p>Duration: 60 mins</p>
+            <p>Difficulty: Beginner</p>
+            <p>Price: £7</p>
+            <p>Schedule: Wednesday 6pm - 7pm</p>
+        </div>
+
+        <div class="activity-card strength intermediate">
+            <h3>Strength Training</h3>
+            <p>Duration: 60 mins</p>
+            <p>Difficulty: Intermediate</p>
+            <p>Price: £9</p>
+            <p>Schedule: Friday 5pm - 6pm</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="~/js/site.js"></script>

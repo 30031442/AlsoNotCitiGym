@@ -1,0 +1,54 @@
+﻿@page
+@model CitiGym.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<section>
+
+    <div class="page-banner">
+        <h2>Contact Us</h2>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+
+        <div class="form-row">
+            <div class="label-box">Name</div>
+            <input type="text" id="name">
+        </div>
+
+        <div class="form-row">
+            <div class="label-box">Email</div>
+            <input type="email" id="email">
+        </div>
+
+        <div class="form-row">
+            <div class="label-box">Message</div>
+            <textarea id="message"></textarea>
+        </div>
+
+        <div class="submit-row">
+            <button type="submit">Send</button>
+        </div>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+    <div class="contact-info">
+
+        <div class="info-card">
+            <h3>Phone</h3>
+            <p>028 7777 1234</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Email</h3>
+            <p>info@citigym.co.uk</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="~/js/site.js"></script>
